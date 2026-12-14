@@ -1,4 +1,5 @@
-
+#define BOOST_TEST_DYN_LINK
+#define BOOST_TEST_MAIN
 #define BOOST_TEST_MODULE test_version
 
 #include "lib.h"
